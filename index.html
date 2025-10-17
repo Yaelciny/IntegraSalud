@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integra Salud</title>
+</head>
+
+<body>
+
+    <!--Navegacion-->
+    <header id="inicio">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <img src="images/logo.png" alt="Royal food" class="logo">
+                <div class="collapse navbar-collapse " id="navbarTogglerDemo03">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="mx-3 nav-link text-light" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="mx-3 nav-link text-light" href="#">Especialidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="mx-3 nav-link text-light" href="#">Localizacion</a>
+                        </li>
+                        <li class="nav-item">
+                            <button type="button" class=" mx-3 btn btn-outline-light">Agendar Cita</button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+        <div class="container-fluid p-5">
+            <div class="row w-100">
+                <div class="col-sm-6">
+                    <div class="inicio-titulo">
+                        <h2 class="fw-bold display-4 mb-3">Cuidamos tu salud, transformamos tu bienestar</h2>
+                        <p class="lead mb-4">En Integra Salud, te ofrecemos atencion medica integral y
+                            personalizada. Nuestro equipo de especialistas esta comprometido con tu
+                            bienestar en cada etaoa de tu vida.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="promociones p-5">
+        <div class="container h-100">
+            <h2 class="px-5 mb-5 fw-bold">Cuida tu salud y recuerda prevenir</h2>
+            <div class="row">
+                <div class="shadow col-md h-100 border rounded p-4 m-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-1 bi-heart-pulse text-danger"></i>
+                        <h5>Electrocardiograma</h5>
+                    </div>
+                    <div class="d-flex my-2 align-items-center">
+                        <p class="fs-2 text-info mb-0"><strong>$120.00</strong></p>
+                        <p class="mx-2 text-secondary text-decoration-line-through mb-0"><strong>$150.00</strong>
+                        </p>
+                    </div>
+                    <p class="text-info">IVA incluido</p>
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-3 bi-calendar"></i>
+                        <p class="mb-0">Require cita previa</p>
+                    </div>
+                    <div class="text-end">
+                        <button type="button" class="btn btn-info px-3">Agendar cita</button>
+                    </div>
+                </div>
+
+                <div class="shadow col-md h-100 border rounded p-4 m-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-1 bi-clipboard2-pulse text-success"></i>
+                        <h5>PapanIcolaou + deteccion del VPH</h5>
+                    </div>
+                    <div class="d-flex my-2 align-items-center">
+                        <p class="fs-2 text-info mb-0"><strong>$365.00</strong></p>
+                        </p>
+                    </div>
+                    <p class="text-info">IVA incluido</p>
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-3 bi-calendar"></i>
+                        <p class="mb-0">Require cita previa</p>
+                    </div>
+                    <div class="text-end">
+                        <button type="button" class="btn btn-info px-3">Agendar cita</button>
+                    </div>
+                </div>
+
+                <div class="shadow col-md h-100 border rounded p-4 m-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-1 bi-person-raised-hand text-warning"></i>
+                        <h5>Densitometria Osea de Columna y Femur</h5>
+                    </div>
+                    <div class="d-flex my-2 align-items-center">
+                        <p class="fs-2 text-info mb-0"><strong>$74.00</strong></p>
+                        <p class="mx-2 text-secondary text-decoration-line-through mb-0"><strong>$85.00</strong>
+                        </p>
+                    </div>
+                    <p class="text-info">IVA incluido</p>
+                    <div class="d-flex align-items-center">
+                        <i class="bi fs-3 bi-calendar"></i>
+                        <p class="mb-0">Require cita previa</p>
+                    </div>
+                    <div class="text-end">
+                        <button type="button" class="btn btn-info px-3">Agendar cita</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="galeria p-5">
+        <div class="container text-center">
+            <h2 class="px-5 mb-5 fw-bold">Sobre Nosotros en Fotos</h2>
+            <div id="carouselExampleFade" class="carousel slide carousel-fade mx-auto" style="max-width: 600px;">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/consultorio4.png" class="d-block w-100 rounded" alt="Consultorio 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/consultorio2.png" class="d-block w-100 rounded" alt="Consultorio 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/consultorio3.png" class="d-block w-100 rounded" alt="Consultorio 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/consultorio1.png" class="d-block w-100 rounded" alt="Consultorio 4">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="catalogo p-5">
+        <div class="container">
+            <h2 class="px-5 mb-5 fw-bold">Nuestros servicios</h2>
+            <div class="row justify-content-center">
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-flask fs-1 text-success mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Laboratorio</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow bg-light-orange d-flex flex-column align-items-center">
+                        <i class="bi bi-tv-fill fs-1 text-warning mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Ultrasonido</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-x-octagon fs-1 text-primary mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Rayos X</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-heart fs-1 text-danger mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Electrocardiograma</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-tux fs-1 text-info mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Veterinaria</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-droplet-half fs-1 text-primary mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Análisis de Agua</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class=" rounded p-4 shadow bg-light-orange d-flex flex-column align-items-center">
+                        <i class="bi bi-thermometer-half fs-1 text-danger mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Temperatura</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-egg-fried fs-1 text-warning mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Nutrición</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class=" rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-gear fs-1 text-success mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Mantenimiento</h5>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2 mb-4">
+                    <div class="rounded p-4 shadow d-flex flex-column align-items-center">
+                        <i class="bi bi-chat-left-text fs-1 text-info mb-2"></i>
+                        <h5 class="fw-bold mt-2 text-center">Asesoría</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="preguntas p-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">Preguntas Frecuentes</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            ¿Como puedo agendar una cita?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Puedes agendar tu cita usando el boton "Agendar Cita" que aparece en nuestros servicios,
+                            seleccionando la fecha y hora disponibles.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            ¿Ofrecen servicios de urgencias?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Si, contamos con atencion urgente en horario de 8:00 a 20:00, con disponibilidad
+                            limitada por especialidad.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="opiniones p-5 bg-secondary">
+        <div class="container">
+            <h2 class="fw-bold mb-5 text-center">Lo que dicen nuestros pacientes</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+                    <div class="carousel-item active">
+                        <p class="fs-5">"Excelente atencion y servicio, me senti muy comodo durante mi consulta."</p>
+                        <h6>- Yael Magdaeno</h6>
+                    </div>
+                    <div class="carousel-item">
+                        <p class="fs-5">"Personal muy profesional y amable, 100% recomendable."</p>
+                        <h6>- Nat</h6>
+                    </div>
+                    <div class="carousel-item">
+                        <p class="fs-5">"Me ayudaron a resolver mi problema de salud rapidamente y con confianza."</p>
+                        <h6>- Yayo</h6>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p> &copy; 2025 | Contacto: integrasalud@gmail.com</p>
+        <nav>
+            <a href="https://facebook.com" class="text-light mx-2 fs-4">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" class="text-light mx-2 fs-4">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com" class="text-light mx-2 fs-4">
+                <i class="bi bi-x"></i>
+            </a>
+        </nav>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

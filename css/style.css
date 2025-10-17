@@ -1,0 +1,47 @@
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+#inicio {
+    min-height: 100vh;
+    background-image: url(../images/fondo.png);
+    background-position: 0 8%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.inicio-titulo {
+    color: white;
+    margin-top: 12%;
+}
+
+.promociones .bi {
+    width: 60px;
+    height: 80px;
+    display: inline-block;
+    line-height: 80px;
+}
+
+footer {
+    background-color: #333;
+    text-align: center;
+    color: aliceblue;
+    padding: 15px;
+}
+
+
+@media (max-width: 778px) {
+    .inicio-titulo {
+        margin-top: 15%;
+        text-align: center;
+    }
+
+    .promociones .col-md, 
+    .catalogo .col-md-2 {
+        flex: 0 0 80%;
+        max-width: 80%;
+        margin: 0 auto 20px;
+    }
+}
+
